@@ -1,0 +1,3 @@
+# holbertonschool-shell
+
+Shell exercises.
