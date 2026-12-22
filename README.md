@@ -1,3 +1,4 @@
 # holbertonschool-shell
 
 Shell exercises.
+- 7-everybody: adds execution permission to the owner, the group owner and the other users, to the file hello.
