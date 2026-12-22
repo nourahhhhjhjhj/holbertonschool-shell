@@ -1,3 +1,5 @@
 # holbertonschool-shell
 
-This repository contains shell basics projects and scripts.
+## permissions
+
+- 0-iam_betty: switches the current user to betty.
